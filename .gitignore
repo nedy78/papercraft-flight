@@ -1,0 +1,8 @@
+# Keep large concept reference JPEGs, duplicate exports, and build artifacts out of GitHub Pages
+references/
+github-upload/
+node_modules/
+dist/
+android/
+.DS_Store
+Thumbs.db

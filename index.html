@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#9acde0" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <title>Papercraft Flight</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="stylesheet" href="./src/styles.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three.module.min.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <canvas id="game-canvas"></canvas>
+
+  <!-- Minimal, zero-clutter tactile paper HUD -->
+  <div id="hud" aria-label="Game controls">
+    <!-- Top-right quiet craft icons: Day/Night, Audio, Controls hint -->
+    <div class="hud-top-right">
+      <button id="btn-daynight" class="paper-icon-btn" title="Switch Day / Night (N)" aria-label="Toggle Day and Night">
+        <span id="icon-daynight">☀</span>
+      </button>
+      <button id="btn-audio" class="paper-icon-btn" title="Toggle Ambient Breeze (M)" aria-label="Toggle Sound">
+        <span id="icon-audio">♪</span>
+      </button>
+      <button id="btn-help" class="paper-icon-btn" title="Controls" aria-label="Show Controls">
+        <span>?</span>
+      </button>
+    </div>
+
+    <!-- Subtle paper compass & region whisper (auto-fades softly) -->
+    <div id="region-banner" class="paper-whisper" aria-live="polite">Lowland River Valley</div>
+
+    <!-- Floating touch joystick (appears on left touch, or subtle guide on mobile) -->
+    <div id="touch-stick-zone">
+      <div id="touch-stick-base">
+        <div id="touch-stick-knob"></div>
+      </div>
+    </div>
+
+    <!-- Right-side camera drag zone on touch devices -->
+    <div id="touch-look-zone"></div>
+
+    <!-- Bottom-right tactile paper action cluster: Speed Cycle + Fly/Lift -->
+    <div class="hud-bottom-right">
+      <button id="btn-speed" class="paper-speed-btn" title="Change Flight Speed (Shift)" aria-label="Change Flight Speed">
+        <span id="speed-label">1x</span>
+      </button>
+      <button id="btn-fly" class="paper-action-btn" aria-label="Jump or Glide">
+        <span id="fly-label">Fly</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Soft welcome overlay (dismisses on first tap/click) -->
+  <div id="intro-overlay" role="dialog" aria-label="Welcome to Papercraft Flight">
+    <div class="paper-card">
+      <div class="paper-tape"></div>
+      <h1>Papercraft Flight</h1>
+      <p class="subtitle">Wander at your own pace. Spread your arms and soar.</p>
+      <div class="controls-grid">
+        <div><strong>Walk / Fly</strong><span>W/↑ Up · S/↓ Down · A/D Left/Right</span></div>
+        <div><strong>Look Around</strong><span>Mouse Drag / Right Drag</span></div>
+        <div><strong>Takeoff / Speed</strong><span>Space / Fly · Shift / Speed (0.5x–3x)</span></div>
+        <div><strong>Day ↔ Night</strong><span>N Key / Sun Icon</span></div>
+      </div>
+      <button id="btn-start" class="paper-start-btn">Begin Wandering</button>
+    </div>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

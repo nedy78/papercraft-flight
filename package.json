@@ -1,0 +1,24 @@
+{
+  "name": "papercraft-flight",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Cozy, free-roaming tactile papercraft exploration and flight game for Android & Web",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "android:init": "npx cap add android",
+    "android:sync": "npm run build && npx cap sync android",
+    "android:open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2",
+    "vite": "^5.4.10"
+  }
+}

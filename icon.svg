@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8ec5db"/>
+      <stop offset="100%" stop-color="#f5e9d0"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#sky)"/>
+  <!-- Hanging string cloud -->
+  <line x1="128" y1="0" x2="128" y2="96" stroke="#d8cfc0" stroke-width="4"/>
+  <path d="M84 122a28 28 0 0 1 26-28 36 36 0 0 1 64-8 24 24 0 0 1 20 36z" fill="#faf6ee"/>
+  <!-- Origami hills -->
+  <polygon points="0,390 150,275 310,395 0,512" fill="#8dab66"/>
+  <polygon points="210,400 385,255 512,370 512,512 190,512" fill="#779659"/>
+  <polygon points="315,295 385,255 435,305 385,315" fill="#f3f8fb"/>
+  <!-- Papercraft gliding boy silhouette / origami glider accent -->
+  <g transform="translate(256 238) rotate(-14)">
+    <!-- Outstretched red hoodie wings -->
+    <polygon points="-132,-12 0,-36 132,-12 118,22 0,8 -118,22" fill="#d6453b"/>
+    <polygon points="0,-36 132,-12 118,22 0,8" fill="#bd372e"/>
+    <!-- Cream head -->
+    <circle cx="0" cy="-42" r="36" fill="#f2e2c8"/>
+    <!-- Spiky brown hair -->
+    <polygon points="-36,-50 -24,-84 -4,-68 12,-88 26,-66 40,-76 34,-44 10,-56 -16,-56" fill="#875634"/>
+    <!-- Rosy cheeks & smile -->
+    <circle cx="-16" cy="-34" r="5" fill="#e69a8d"/>
+    <circle cx="16" cy="-34" r="5" fill="#e69a8d"/>
+    <circle cx="-11" cy="-43" r="3.5" fill="#4a3122"/>
+    <circle cx="11" cy="-43" r="3.5" fill="#4a3122"/>
+    <path d="M-6,-34 Q0,-28 6,-34" fill="none" stroke="#4a3122" stroke-width="3" stroke-linecap="round"/>
+    <!-- Blue denim legs -->
+    <polygon points="-24,14 0,10 -12,86 -36,80" fill="#477497"/>
+    <polygon points="0,10 24,14 36,80 12,86" fill="#3a6180"/>
+  </g>
+</svg>

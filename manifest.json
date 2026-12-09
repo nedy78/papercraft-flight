@@ -1,0 +1,19 @@
+{
+  "name": "Papercraft Flight",
+  "short_name": "Papercraft",
+  "description": "Cozy, free-roaming tactile papercraft exploration and flight game.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#d7e8ee",
+  "theme_color": "#9acde0",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

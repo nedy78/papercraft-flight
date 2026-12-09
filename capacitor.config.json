@@ -1,0 +1,13 @@
+{
+  "appId": "com.papercraft.flight",
+  "appName": "Papercraft Flight",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#d7e8ee",
+    "allowMixedContent": false,
+    "captureInput": true
+  }
+}
